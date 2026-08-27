@@ -19,7 +19,7 @@ const Hero = () => {
           View Projects
         </a>
 
-        <a href="/Drita_Kryeziu__cv.pdf" className="btn-secondary" download>
+        <a href="/Drita_Kryeziu_CV.pdf" className="btn-secondary" download>
           Download CV
         </a>
       </div>
